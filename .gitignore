@@ -1,0 +1,6 @@
+.venv/
+data/raw/
+data/quarantine/
+.env
+.ipynb_checkpoints/
+__pycache__/
