@@ -1,6 +1,7 @@
 # Why It Hits
 
 **What makes some Moroccan rap songs popular?**
+Status: started 17 December 2026, planned to finish 13 January 2027. No findings yet.
 
 A data analysis project by Redallah Tarkaoui, published under [MoroccanWhys](https://moroccanwhys.github.io).
 
